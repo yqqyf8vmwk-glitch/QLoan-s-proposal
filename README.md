@@ -174,12 +174,12 @@ Acceptance fee on this deal: **15% of full interest** = 15% × 300,000 = **45,00
 
 Undistributed protocol revenue (`earnedAmount - distributedAmount`) is split:
 
-- **3%** burned
+- **2%** burned
+- **1%** transferred to the **QLoan** shareholders
 - **97%** transferred to the **QVault** smart contract
 
-This follows the same QVault recirculation pattern used by contracts such as QBond: revenue supports `$QVAULT` / `$QCAP` holders and further ecosystem burns via QVault reinvestment.
+This follows the same QVault recirculation pattern used by contracts such as QBond: revenue supports `$QVAULT` / `$QCAP` holders and further ecosystem burns via QVault reinvestment, with a portion for QLoan's Shareholders.
 
-Qloan itself does not pay IPO shareholders directly.
 
 ---
 
@@ -199,7 +199,7 @@ Qloan itself does not pay IPO shareholders directly.
 | **Lookup by id** | `GetLoanReqById` returns a single request without scanning the full list |
 | **Paginated listing** | `GetAllLoanReqs` skips `offset` entries and returns up to 128 requests |
 | **IDLE auto-expiry** | Unmatched requests are removed after 5 epochs; locked credit principal is refunded |
-| **QVault + burn** | Protocol fees: 97% to QVault, 3% burned |
+| **QVault + Shareholders + burn** | Protocol fees: 97% to QVault, 1% to SH, 2% burned |
 
 ---
 
