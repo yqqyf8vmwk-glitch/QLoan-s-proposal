@@ -259,7 +259,7 @@ PlaceLoanReq
 | `_CheckAssetsPresence` | Private function | Confirms the owner still has enough free shares after subtracting amounts reserved in other Qloan deals. |
 | `_FillLoanReqForOutput` | Private function | Maps stored `LoanReqInfo` plus `reqId` into `LoanOutputInfo` for queries (including `fullInterest`). |
 | `BEGIN_EPOCH` | System hook | Decrements `epochsLeft` on ACTIVE loans, updates `debtAmount` from `fullInterest` after 34% elapsed, seizes collateral on default, expires unmatched IDLE requests after 5 epochs (refunding locked credit principal), then `cleanupIfNeeded()` on the request map. |
-| `END_EPOCH` | System hook | Burns 3% and sends 97% of new protocol revenue to QVault. |
+| `END_EPOCH` | System hook | Burns 2%, sends 1% to shareholders and sends 97% of new protocol revenue to QVault. |
 | `INITIALIZE` | System hook | Starts request ids at 1; zeroes counters. |
 | `PRE_ACQUIRE_SHARES` | System hook | Allows incoming share transfers (`allowTransfer = true`). |
 | `POST_INCOMING_TRANSFER` | System hook | Refunds standard QU transfers to the sender. Invocation rewards used by procedures are kept. |
